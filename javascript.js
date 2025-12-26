@@ -254,8 +254,29 @@ function reversedWord(word) {
 // or
 // `Math.min
 // `
-
 // Example: [5, 1, 9, 3] → 8 “9-1=8"
+function maxDiff(arrOfNumbers) {
+  let len = arrOfNumbers.length;
+
+  let maxArrNum = arrOfNumbers[0],
+    minArrNum = arrOfNumbers[0];
+
+  // Finding the max possible num
+  for (let i = 0; i < len; i++) {
+    if (arrOfNumbers[i] > maxArrNum) {
+      maxArrNum = arrOfNumbers[i];
+    }
+  }
+
+  // Finding the min possible num
+  for (let i = 0; i < len; i++) {
+    if (arrOfNumbers[i] < minArrNum) {
+      minArrNum = arrOfNumbers[i];
+    }
+  }
+
+  return maxArrNum - minArrNum;
+}
 
 /*_____________________________________________________________________________*/
 
@@ -316,3 +337,12 @@ function checkPassword(userPassword) {
 // setTimeout(() => console.log('Timeout 1'), 0);
 // Promise.resolve().then(()=>console.log('Promise 1'));
 // console.log('End');
+
+// النتيجه
+
+// Start
+// End
+// Promise 1
+// Timeout 1
+
+// عشان ال promise ليه الاولويه
